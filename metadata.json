@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Virtual Stylist",
+  "description": "AI-powered fashion assistant that generates complete outfit options (Casual, Business, Night Out) based on a photo of a single clothing item.",
+  "requestFramePermissions": []
+}
